@@ -12,8 +12,9 @@ A modern, responsive developer portfolio built with **React**, **Vite**, **Tailw
 
 ## Local Setup
 
-1. Install dependencies:
+1. Navigate to the portfolio folder and install dependencies:
    ```bash
+   cd portfolio
    npm install
    ```
 2. Start the development server:
@@ -37,19 +38,9 @@ All portfolio content lives in `src/data/portfolioData.js`:
 - **Resume PDF**: Place your resume file at `public/resume.pdf`, then set `available: true` and `filePath: '/resume.pdf'` in `RESUME_CONFIG`.
 - **LinkedIn**: Add your real profile URL to `PERSONAL_INFO.linkedinUrl` when available.
 
-## Deploying to GitHub & Vercel
+## Deploying on Vercel
 
-1. Initialize Git and push to GitHub:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial portfolio release"
-   git branch -M main
-   git remote add origin https://github.com/Ayush-singh627/<your-repo-name>.git
-   git push -u origin main
-   ```
-2. Deploy on Vercel:
-   - Sign in at [vercel.com](https://vercel.com) with GitHub.
-   - Click **Add New Project** and import your portfolio repository.
-   - Vercel automatically detects **Vite** (`npm run build`, output directory `dist`).
-   - Click **Deploy**.
+1. Sign in at [vercel.com](https://vercel.com) with GitHub and import `Ayush-singh627/CSE_15_FSD_373`.
+2. Set the **Root Directory** to `portfolio`.
+3. Vercel automatically detects **Vite** (`npm run build`, output directory `dist`).
+4. Click **Deploy**.
